@@ -1,0 +1,2 @@
+
+- El dataset de gobierno solo tiene datos hasta 2022. El dataset de generalitat tiene más, pero estos no tienen causa ni coordenadas. 
