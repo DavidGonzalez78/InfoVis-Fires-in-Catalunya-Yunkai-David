@@ -1,6 +1,6 @@
-# Visualization of fires in catalonia
+# Visualization of fires in Catalonia
 
-This project presents an explanatory visualization of forest fires in Catalonia between 1998 and 2024. The data comes from the Government of Spain and the Generalitat de Catalunya. We used Python for data preprocessing and management, Altair for chart design, and Streamlit to build the final dashboard, which can be run as a web application. The visualization addresses four main questions:
+This project presents an explanatory visualization of forest fires in Catalonia between 1998 and 2024. The data comes from the Government of Spain and the Generalitat de Catalonia. We used Python for data preprocessing and management, Altair for chart design, and Streamlit to build the final dashboard, which can be run as a web application. The visualization addresses four main questions:
 
 - **Q1:** What is the distribution of fires in Catalonia?
 
